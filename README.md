@@ -1,4 +1,4 @@
-# Grundlagen-Geo-Sys-
+# Grundlagen der Geoinformationssysteme
 
 # EP 1
 ## Beispiel 1
