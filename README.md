@@ -11,7 +11,9 @@
 
 # EP 02
 ## Übung 03 - Georeferenzieren
+https://github.com/JKGuGs/Grundlagen-Geo-Sys-/blob/main/Georef%3B%20passpunte.png
 
+https://github.com/JKGuGs/Grundlagen-Geo-Sys-/blob/main/Geroref.png
 
 ## Übung 04 - Digitalisieren
 
