@@ -16,7 +16,9 @@
 ![enter image description here](https://github.com/JKGuGs/Grundlagen-Geo-Sys-/blob/main/Geroref.png?raw=true)
 
 ## Übung 04 - Digitalisieren
+![enter image description here](https://github.com/JKGuGs/Grundlagen-Geo-Sys-/blob/main/digitalisieren.png?raw=true)
 
+![enter image description here](https://github.com/JKGuGs/Grundlagen-Geo-Sys-/blob/main/Digitalisieren%2C%20Georef.png?raw=true)
 
 # EP 03
 ## Übung 05 - Standortanalyse
