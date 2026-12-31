@@ -22,6 +22,7 @@
 
 # EP 03
 ## Übung 05 - Standortanalyse
+![enter image description here](https://github.com/JKGuGs/Grundlagen-Geo-Sys-/blob/main/Standortanalyse.png?raw=true)
 
 
 ## HA - Standortanalyse
